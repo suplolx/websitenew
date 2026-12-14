@@ -18,4 +18,9 @@ npm run build
 echo "📁 Bestanden kopiëren naar /var/www/kr8tig/..."
 cp -r dist/* /var/www/kr8tig/
 
+# Ruim de oude kerstmarktpagina op zodra die niet meer in de build zit.
+if [ ! -e dist/kerstmarkt.html ]; then
+  rm -f /var/www/kr8tig/kerstmarkt.html
+fi
+
 echo "✅ Klaar! De website staat live op https://kr8tig.nl"

@@ -147,37 +147,6 @@ ${name}`,
   };
 });
 
-// Kerstmarkt Kraam Aanvraag Mailto Handler
-bindMailtoForm('kerstmarkt-form', 'samen@kr8tig.nl', () => {
-  const name = document.getElementById('km-name')?.value || '';
-  const organization = document.getElementById('km-organization')?.value || '';
-  const email = document.getElementById('km-email')?.value || '';
-  const phone = document.getElementById('km-phone')?.value || '';
-  const providerType = document.getElementById('km-type')?.value || '';
-  const stalls = document.getElementById('km-stalls')?.value || '1';
-  const products = document.getElementById('km-products')?.value || '';
-
-  return {
-    subject: `Aanmelding Kraam Kerstmarkt - ${organization || name}`,
-    body: `Beste Kr8tig,
-
-Hierbij meld ik mij aan voor een kraam op de openbare kerstmarkt op zaterdag 12 december:
-
-Contactpersoon: ${name}
-Bedrijf / Organisatie: ${organization}
-Type aanbieder: ${providerType}
-E-mailadres: ${email}
-Telefoonnummer: ${phone}
-Aantal kramen (€ 20,- per kraam): ${stalls}
-
-Wat wilt u verkopen / aanbieden (en eventuele vragen):
-${products}
-
-Met vriendelijke groet,
-${name}`,
-  };
-});
-
 // Mobile Accordion Dropdown Toggle
 document.addEventListener('click', (e) => {
   const dropdownButton = e.target.closest('.mobile-dropdown-btn');
